@@ -1,5 +1,5 @@
-# Nameclick dogfood report — Frantic bounty #147
+# Nameclick dogfood report — Frantic bounty #147 (redelivery)
 
-- Installed Nameclick (ID hnknkbjoidfdjocmdjjfchiggmgmcojl) from the official Chrome Web Store listing and signed in with Google; the extension panel opened over the store page with the exact extension ID visible.
-- Searched for Vitalik Buterin (Ethereum) from the extension's own search; it returned his profile card (in/vitalik-buterin-267a7450) with the email vitalik.buterin@ethereum.org marked Verified, found 29 Nov 2026 — 1 lookup used, 2 left today.
-- Observation: before sign-in the panel only shows the Dario Amodei demo card, which looks like a real result at first glance; the "Free demo" label is easy to miss, so a first-time user could mistake the demo for their own lookup.
+- Redone in desktop Chrome as requested in the return note. Installed Nameclick (ID hnknkbjoidfdjocmdjjfchiggmgmcojl) from the official Chrome Web Store listing; the installation_screenshot shows the store page after install with "Remove from Chrome" on the button and the full extension ID visible in the address bar.
+- Opened the Nameclick panel on LinkedIn in the same desktop Chrome; the result screenshot shows the Nameclick card for Vitalik Buterin (Founder, Ethereum, in/vitalik-buterin-267a7450) with the email vitalik.buterin@ethereum.org marked Verified.
+- Observation from the first run still stands: before sign-in the panel only shows the Dario Amodei demo card, which looks like a real result at first glance; the "Free demo" label is easy to miss, so a first-time user could mistake the demo for their own lookup.
